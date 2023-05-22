@@ -1,21 +1,33 @@
 # Job Board Platform API Documentation
 
 ## Overview
-The Job Board Platform API is designed to provide a comprehensive set of endpoints for creating, retrieving, updating, and deleting data related to employers, job listings, seekers, and user management. This API serves as the backend for a job board platform, facilitating communication between clients and the server.
+The Job Board Platform API is designed to provide a comprehensive set of endpoints for creating, retrieving, updating, and deleting data related to employers, job listings, seekers, and user management. This API serves as the backend for a job board platform, facilitating communication between clients and the server.This project aims to create a web application for managing job listings and applications. It provides a platform for employers to post job listings, seekers to apply for jobs, and administrators to manage the system.
 
-## Technology Stack
+## Technologies Used
 The Job Board Platform API is built using the following technologies:
-- Express.js: A lightweight and flexible Node.js web application framework for handling HTTP requests and building APIs.
+- Express.js: (Backend web framework )A lightweight and flexible Node.js web application framework for handling HTTP requests and building APIs.
 - Prisma: A modern database toolkit that provides an Object-Relational Mapping (ORM) layer for interacting with the MySQL database.
 - MySQL: A widely-used open-source relational database management system.
+- Postman: API documentation and testing tool.
 
-## API Design
-The API follows RESTful design principles, allowing clients to interact with the server through various endpoints. The following are the main sections of the API:
+## Project Structure
+The API follows RESTful design principles, allowing clients to interact with the server through various endpoints,the project follows a modular structure with the following components:
 
-1. Employers: Endpoints for managing employer data, including creating, retrieving, updating, and deleting employers.
-2. Job Listings: Endpoints for managing job listings, including creating, retrieving, updating, and deleting job listings. Additionally, a search endpoint is available to retrieve job listings based on a search query.
-3. Seekers: Endpoints for managing seeker data, including creating, retrieving, updating, and deleting seekers.
-4. User Management: Endpoints for user-related functionality, such as user registration, login, and other user management operations.
+- `employer` folder: Contains API endpoints for managing employers. It includes features such as creating, updating, and deleting employers. The endpoints are implemented in the `services.js` file.
+
+- `joblistings` folder: Contains API endpoints for managing job listings. It includes features such as creating, updating, and deleting job listings. The endpoints are implemented in the `jobListing.js` file.
+
+- `seekers` folder: Contains API endpoints for managing job seekers. It includes features such as creating, updating, and deleting job seekers. The endpoints are implemented in the `seek.js` file.
+
+- `user` folder: Contains API endpoints for managing user authentication and authorization. It includes features such as user registration and login. The endpoints are implemented in the `user.js` file.
+
+## API Documentation
+The API endpoints are documented using Postman. You can import the Postman collection available in the repository to explore and test the APIs. The collection includes detailed descriptions of each endpoint, request examples, and expected responses.
+
+To access the API documentation in Postman:
+1. Install Postman on your local machine if you haven't already.
+2. Import the Postman collection file provided in the repository.
+3. You will find a list of API endpoints with their respective documentation, including request formats and response structures.
 
 ## Database Schema
 The API relies on the following database schema defined in `schema.prisma`:
@@ -39,11 +51,14 @@ The schema captures the relationships between different models, enabling efficie
 To ensure the security of the Job Board Platform API, the following measures have been implemented:
 - User Authentication: Users can register and log in to the platform using secure authentication mechanisms.
 - User Authorization: Access to certain API endpoints is restricted based on user roles and permissions, ensuring that only authorized users can perform sensitive operations.
-- Data Protection: Sensitive data, such as passwords and user credentials, are securely stored and transmitted using encryption.
 
 ## Documentation and Testing
 The API is documented using Postman, which provides detailed descriptions of each endpoint, their expected inputs, and response formats. Postman also enables easy testing of API functionality, allowing developers to validate and troubleshoot their API requests and responses.
 
+To execute the tests:
+1. Set up the project and ensure all dependencies are installed.
+2. Run the testing command specified in the project's documentation .
+3. The tests will be executed, and the results will be displayed, indicating the success or failure of each test case.
+
 ## Conclusion
 The Job Board Platform API provides a robust set of endpoints for managing employer, job listing, seeker, and user data. By following RESTful design principles, implementing security measures, and leveraging modern technologies, the API offers a reliable and scalable solution for building a job board platform.
-
