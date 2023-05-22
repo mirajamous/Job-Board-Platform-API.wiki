@@ -64,7 +64,16 @@ To ensure the security of the Job Board Platform API, the following measures hav
 
 ## How to run the project in your PC 
 
-* Download all the programs you need, *the visual code* , *MySQL Server* , *MySQL WorkBench* and *Postman*
+- Download all the programs you need: **the visual code** , **MySQL Server** , **MySQL WorkBench** and **Postman** .
+- Clone the project in Visual Studio Code.
+- write the MySQL server port 8081 in the `test.js` file.
+- Add the database name that you use in MySQL Workbench and your password in the `.evn` file.
+
+```js
+ DATABASE_URL="mysql://root:Aseel12345@localhost:3306/job_board"
+```
+
+- Now the project needs some downloads, open the terminal and download the following:
 
 ## Documentation and Testing
 The API is documented using Postman, which provides detailed descriptions of each endpoint, their expected inputs, and response formats. Postman also enables easy testing of API functionality, allowing developers to validate and troubleshoot their API requests and responses.
