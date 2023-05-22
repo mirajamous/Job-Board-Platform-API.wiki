@@ -23,7 +23,7 @@ Example response:
     },
     
   ]
-}
+}```
 
 
 ## POST / **Create Employer**
