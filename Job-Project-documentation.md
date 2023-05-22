@@ -9,6 +9,8 @@ The Job Board Platform API is built using the following technologies:
 - Prisma: A modern database toolkit that provides an Object-Relational Mapping (ORM) layer for interacting with the MySQL database.
 - MySQL: A widely-used open-source relational database management system.
 - Postman: API documentation and testing tool.
+- VS code: A Source-code editor.
+-MySQL Workbench: A visual database design tool.
 
 ## Project Structure
 The API follows RESTful design principles, allowing clients to interact with the server through various endpoints,the project follows a modular structure with the following components:
