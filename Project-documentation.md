@@ -12,6 +12,8 @@ The Job Board Platform API is built using the following technologies:
 - VS code: A Source-code editor.
 -MySQL Workbench: A visual database design tool.
 
+##
+
 ### We use RESTAPI 
 
 We used RESTAPI to build the project, which is an API that conforms to the REST design principles, or Representational State Transfer Architectural Pattern. For this reason, REST APIs are sometimes referred to as RESTful APIs. At the beginning, we chose it because it supports dealing with CRUD operations in a smooth and understandable way so that any programmer in the team can understand and deal with it, in addition to that it is based on the HTTP (Hypertext Transfer Protocol), which is the basis for communication on the World Wide Web. They use HTTP methods, such as GET, POST, PUT, DELETE, etc., to perform various operations on resources, and it is nice that they are separate from the design of the front-ends, and thus it is easy for us to work in the back-end and front-end separately, regardless of the number of programmers in the project.
