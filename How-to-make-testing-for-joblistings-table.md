@@ -1,5 +1,9 @@
 # Job Listing API Testing
 
+>>Please note that you need to have the server running at http://localhost:8081 to be able to send requests to it.
+
+
+
 ## Get all job listings
 
 - **URL**: `GET` http://localhost:8081/joblistings
