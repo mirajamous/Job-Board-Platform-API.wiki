@@ -1,4 +1,4 @@
-## GET **Create Employer**
+## GET or **Create Employer**
 - **URL:** `POST` http://localhost:8081/employer
 - **Request body (JSON):**
 
