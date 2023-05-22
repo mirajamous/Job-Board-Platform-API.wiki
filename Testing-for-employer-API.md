@@ -45,7 +45,7 @@ Example response:
     "password": "employerPassword"
   } 
 
-- **Description:** This will create an employer with the provided name and email.
+- **Description:** This will create an employer with the provided name, email and password.
 
 ## Delete Employer by ID
 
@@ -76,6 +76,8 @@ Replace `{{employerid}}` with the ID of the employer you want to delete.
 
 - Replace `{{employerid}}` with the ID of the employer you want to update his password.
 
+- **Description:** : This will update the employer with the specified ID with the provided details.
+
 **Request body (JSON):**
   ```json
   {
@@ -83,6 +85,7 @@ Replace `{{employerid}}` with the ID of the employer you want to delete.
   }
 ```
 
+##
 
 >Please note that you need to have the server running at http://localhost:8081 to be able to send requests to it.
 >>if you running the server in deferent port make sure to replace the port in url to your port and replace it in the code in `test.js` file :
