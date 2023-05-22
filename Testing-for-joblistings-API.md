@@ -37,8 +37,18 @@ Example response:
 
 ## Get job listings by title or location
 
-- **URL**: `GET` http://localhost:8081/joblistings/{query}
-- **Replace `{query}`** with the title or location you want to search for, make sure to add an existing title or location.
+- **URL**: `GET` http://localhost:8081/joblistings/search
+- **Add request to body** , make sure to add an existing title or location or salary.
+
+-**Request body (JSON)**
+```json
+{
+    "title": "Data Analyst",
+    "salary": "60000",
+    "location": "New York"
+}
+```
+
 - **Description**: This will retrieve job listings that contain the specified title or location.
 
 ## Create job listings
@@ -67,15 +77,15 @@ Example response:
 
 ## Delete job listing by ID
 
-- **URL**: `DELETE` http://localhost:8081/joblistings/{id}
-- **Replace `{id}`** with the ID of the job listing you want to delete.
+- **URL**: `DELETE` http://localhost:8081/joblistings/{{joblistingID}}
+- **Replace `{{joblistingID}}`** with the ID of the job listing you want to delete.
 
 - **Description**: This will delete the job listing with the specified ID.
 
 ## Update job listing by ID
 
-- **URL**: `PUT` http://localhost:8081/joblistings/{id}
-- **Replace `{id}`** with the ID of the job listing you want to update.
+- **URL**: `PUT` http://localhost:8081/joblistings/{{joblistingID}}
+- **Replace `{{joblistingID}}`** with the ID of the job listing you want to update.
 - **Request body (JSON)** :
 
 ```json
