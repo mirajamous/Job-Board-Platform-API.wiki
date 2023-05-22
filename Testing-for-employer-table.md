@@ -36,7 +36,7 @@ Replace `{id}` with the ID of the employer you want to delete.
 
 To retrieve the list of all employers, send a GET request to the following URL:
 
-**URL:** `GET` http://localhost:8081/employer
+- **URL:** `GET` http://localhost:8081/employer
 
 - **Description:** : This will return a list of all employers registered in the system.
 
@@ -55,6 +55,6 @@ Example response:
       "name": "Employer 2",
       "email": "employer2@example.com"
     },
-    ...
+    
   ]
 }
