@@ -81,7 +81,25 @@ app.listen(8081, () =>
  DATABASE_URL="mysql://root:{Your database Password}@localhost:3306/{your database name}"
 ```
 
-- Now the project needs some downloads, open the terminal and download the following:
+- Run the project by typing `node test.js` in your terminal .
+
+- if the project doesn't work maybe it needs some downloads, open the terminal and download what they need, we use this command when we build the 
+project:
+    - `npm i` : This command is used to install all the dependencies listed in the `package.json` file. It downloads and installs the required packages 
+      from the npm registry into the `node_modules` directory.
+
+    - `npx prisma migrate dev --name create-applications-table` : This command is specific to Prisma, a database toolkit. It runs a migration to create a 
+       new table called applications in the database. The --name flag provides a name for the migration.
+
+    - `npx prisma migrate dev` : This command runs any pending database migrations that have not been applied yet. It applies the migrations to the 
+       database, updating the schema and data as necessary.
+
+    - `npm i express mysql` : This command installs the Express framework and the MySQL driver as dependencies. Express is a popular web framework for 
+       Node.js, and the MySQL driver enables communication with the MySQL database from your Node.js application.
+
+    
+
+
 
 ## Documentation and Testing
 The API is documented using Postman, which provides detailed descriptions of each endpoint, their expected inputs, and response formats. Postman also enables easy testing of API functionality, allowing developers to validate and troubleshoot their API requests and responses.
