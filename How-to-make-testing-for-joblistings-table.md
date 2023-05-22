@@ -3,7 +3,7 @@
 >Please note that you need to have the server running at http://localhost:8081 to be able to send requests to it.
 >>if you running the server in deferent port make sure to replace the port in url to your port and replace it in the code in `test.js` file :
 
-```
+```js
 app.listen(8081, () =>
   console.log("🚀 Server ready at: http://localhost:8081")
 );
