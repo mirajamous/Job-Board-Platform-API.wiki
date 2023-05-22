@@ -1,1 +1,5 @@
-Welcome to the Job-Board-Platform-API wiki!
+# You can access Wiki pages by click on them on the right of the page or click on the options below:
+
+* [Project documentation](https://github.com/mirajamous/Job-Board-Platform-API/wiki/Project-documentation)
+
+
