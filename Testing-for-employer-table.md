@@ -19,15 +19,16 @@ Replace `{id}` with the ID of the employer you want to delete.
 
 ## Update Employer by ID
 
-**URL:** `PUT` http://localhost:8081/employer/{id}
+- **URL:** `PUT` http://localhost:8081/employer/{id}
 
-Replace `{id}` with the ID of the employer you want to update.
+- Replace `{id}` with the ID of the employer you want to update.
 
 **Request body (JSON):**
 ```json
 {
   "name": "Updated Employer Name",
   "email": "updated-email@example.com"
-}
+} 
 
-**Description:** : This will update the employer with the specified ID with the provided details.
+
+- **Description:** : This will update the employer with the specified ID with the provided details.
