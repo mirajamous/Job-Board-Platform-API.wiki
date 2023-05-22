@@ -24,10 +24,10 @@ Replace `{id}` with the ID of the employer you want to delete.
 - Replace `{id}` with the ID of the employer you want to update.
 
 **Request body (JSON):**
-```json
-{
-  "name": "Updated Employer Name",
+  ```json
+  {
+    "name": "Updated Employer Name",
   "email": "updated-email@example.com"
-} 
+  } 
 
 - **Description:** : This will update the employer with the specified ID with the provided details.
