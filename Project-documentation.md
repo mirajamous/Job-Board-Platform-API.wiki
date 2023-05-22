@@ -62,6 +62,10 @@ To ensure the security of the Job Board Platform API, the following measures hav
 - User Authentication: Users can register and log in to the platform using secure authentication mechanisms.
 - User Authorization: Access to certain API endpoints is restricted based on user roles and permissions, ensuring that only authorized users can perform sensitive operations.
 
+## How to run the project in your PC 
+
+* Download all the programs you need, *the visual code* , *MySQL Server* , *MySQL WorkBench* and *Postman*
+
 ## Documentation and Testing
 The API is documented using Postman, which provides detailed descriptions of each endpoint, their expected inputs, and response formats. Postman also enables easy testing of API functionality, allowing developers to validate and troubleshoot their API requests and responses.
 
