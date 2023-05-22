@@ -46,7 +46,7 @@
 ## Update job listing by ID
 
 - **URL**: `PUT` http://localhost:8081/joblistings/{id}
--**Replace `{id}`** with the ID of the job listing you want to update.
+- **Replace `{id}`** with the ID of the job listing you want to update.
 - **Request body (JSON)** :
 
 ```json
@@ -59,5 +59,5 @@
 }
 ```
 
--**Description**: This will update the job listing with the specified ID with the provided details.
+- **Description**: This will update the job listing with the specified ID with the provided details.
 
