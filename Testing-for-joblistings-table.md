@@ -33,6 +33,7 @@ Example response:
    
   ]
 }
+```
 
 ## Get job listings by title or location
 
