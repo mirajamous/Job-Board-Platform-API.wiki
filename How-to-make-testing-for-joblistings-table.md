@@ -34,18 +34,20 @@
     }
   ]
 
--**Description**: This will create multiple job listings with the provided details.
+- **Description**: This will create multiple job listings with the provided details.
 
 ##Delete job listing by ID
--**URL**: `DELETE` http://localhost:8081/joblistings/{id}
--**Replace `{id}`** with the ID of the job listing you want to delete.
 
--**Description**: This will delete the job listing with the specified ID.
+- **URL**: `DELETE` http://localhost:8081/joblistings/{id}
+- **Replace `{id}`** with the ID of the job listing you want to delete.
+
+- **Description**: This will delete the job listing with the specified ID.
 
 ##Update job listing by ID
--URL: `PUT` http://localhost:8081/joblistings/{id}
--Replace `{id}` with the ID of the job listing you want to update.
--Request body (JSON):
+
+- **URL**: `PUT` http://localhost:8081/joblistings/{id}
+-**Replace `{id}`** with the ID of the job listing you want to update.
+- **Request body (JSON)** :
 
 ```json
 {
@@ -55,6 +57,7 @@
   "salary": "Updated Salary",
   "location": "Updated Location"
 }
+```
 
 -**Description**: This will update the job listing with the specified ID with the provided details.
 
