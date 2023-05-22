@@ -8,6 +8,32 @@
 - **Request**: No request body or parameters required.
 - **Description**: This will retrieve all job listings.
 
+
+Example response:
+```json
+{
+  "success": true,
+  "jobListings": [
+    {
+      "id": 1,
+      "title": "Software Engineer",
+      "description": "We are seeking a skilled Software Engineer...",
+      "requirements": "Bachelor's degree in Computer Science...",
+      "salary": "100,000",
+      "location": "New York"
+    },
+    {
+      "id": 2,
+      "title": "Data Analyst",
+      "description": "We are looking for a Data Analyst to join our team...",
+      "requirements": "Bachelor's degree in Statistics or related field...",
+      "salary": "70,000",
+      "location": "San Francisco"
+    },
+   
+  ]
+}
+
 ## Get job listings by title or location
 
 - **URL**: `GET` http://localhost:8081/joblistings/{query}
