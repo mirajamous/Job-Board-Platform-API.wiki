@@ -9,20 +9,27 @@ To retrieve the list of all employers, send a GET request to the following URL:
 Example response:
 ```json
 {
-  "success": true,
-  "employers": [
-    {
-      "id": 1,
-      "name": "Employer 1",
-      "email": "employer1@example.com"
-    },
-    {
-      "id": 2,
-      "name": "Employer 2",
-      "email": "employer2@example.com"
-    },
-    
-  ]
+    "success": true,
+    "employers": [
+        {
+            "id": 1,
+            "name": "employer1",
+            "email": "employer1@yahoo.com",
+            "password": "$2b$10$5DJNybjBrwx2PQrefS1xBc0/oX5P9ykcCwVKQRX676lXdxW"
+        },
+        {
+            "id": 2,
+            "name": "employer2",
+            "email": "employer2@yahoo.com",
+            "password": "$2b$10$5DJNybjBrwx2PQrefS1xBc0/oX5P9ykcCwVKQRX676lXdxW"
+        },
+        {
+            "id": 3,
+            "name": "employer3",
+            "email": "employer3@gmail.com",
+            "password": "$2b$10$278eeNT7ivRoTb243SKT2eVMhWMpNTWZMlc5.TO51VNDewMmXMBxq"
+        }
+    ]
 }
 ```
 
@@ -34,24 +41,25 @@ Example response:
   ```json
   {
     "name": "Employer Name",
-    "email": "employer@example.com"
+    "email": "employer@example.com",
+    "password": "employerPassword"
   } 
 
 - **Description:** This will create an employer with the provided name and email.
 
 ## Delete Employer by ID
 
-**URL:** `DELETE` http://localhost:8081/employer/{id}
+**URL:** `DELETE` http://localhost:8081/employer/{{employerid}}
 
-Replace `{id}` with the ID of the employer you want to delete.
+Replace `{{employerid}}` with the ID of the employer you want to delete.
 
 **Description:** This will delete the employer with the specified ID.
 
 ## Update Employer by ID
 
-- **URL:** `PUT` http://localhost:8081/employer/{id}
+- **URL:** `PUT` http://localhost:8081/employer/{{employerid}}
 
-- Replace `{id}` with the ID of the employer you want to update.
+- Replace `{{employerid}}` with the ID of the employer you want to update.
 
 **Request body (JSON):**
   ```json
@@ -62,7 +70,19 @@ Replace `{id}` with the ID of the employer you want to delete.
 ```
 - **Description:** : This will update the employer with the specified ID with the provided details.
 
-##
+## Employer change password 
+
+- **URL** : `PUT` http://localhost:8081/employer/changepassword/{{employerid}}
+
+- Replace `{{employerid}}` with the ID of the employer you want to update his password.
+
+**Request body (JSON):**
+  ```json
+  {
+    "password": "1234"
+  }
+```
+
 
 >Please note that you need to have the server running at http://localhost:8081 to be able to send requests to it.
 >>if you running the server in deferent port make sure to replace the port in url to your port and replace it in the code in `test.js` file :
