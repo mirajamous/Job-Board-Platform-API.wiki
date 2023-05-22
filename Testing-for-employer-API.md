@@ -49,17 +49,17 @@ Example response:
 
 ## Delete Employer by ID
 
-**URL:** `DELETE` http://localhost:8081/employer/{{employerid}}
+- **URL:** `DELETE` http://localhost:8081/employer/{{employerid}}
 
-Replace `{{employerid}}` with the ID of the employer you want to delete.
+- **Replace:**  `{{employerid}}` with the ID of the employer you want to delete.
 
-**Description:** This will delete the employer with the specified ID.
+- **Description:** This will delete the employer with the specified ID.
 
 ## Update Employer by ID
 
 - **URL:** `PUT` http://localhost:8081/employer/{{employerid}}
 
-- Replace `{{employerid}}` with the ID of the employer you want to update.
+- **Replace:** `{{employerid}}` with the ID of the employer you want to update.
 
 **Request body (JSON):**
   ```json
@@ -74,7 +74,7 @@ Replace `{{employerid}}` with the ID of the employer you want to delete.
 
 - **URL** : `PUT` http://localhost:8081/employer/changepassword/{{employerid}}
 
-- Replace `{{employerid}}` with the ID of the employer you want to update his password.
+- **Replace:** `{{employerid}}` with the ID of the employer you want to update his password.
 
 - **Description:** : This will update the employer with the specified ID with the provided details.
 
