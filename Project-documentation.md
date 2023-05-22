@@ -31,6 +31,10 @@ The API follows RESTful design principles, allowing clients to interact with the
 
 - `user` folder: Contains API endpoints for managing user authentication and authorization. It includes features such as user registration and login. The endpoints are implemented in the `user.js` file.
 
+
+- `Application.js`: This file includes features such as creating, updating, and deleting Applications  The endpoints are implemented in it.
+
+
 ## API Documentation
 The API endpoints are documented using Postman. You can import the Postman collection available in the repository to explore and test the APIs. The collection includes detailed descriptions of each endpoint, request examples, and expected responses.
 
