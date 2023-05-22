@@ -36,14 +36,14 @@
 
 - **Description**: This will create multiple job listings with the provided details.
 
-##Delete job listing by ID
+## Delete job listing by ID
 
 - **URL**: `DELETE` http://localhost:8081/joblistings/{id}
 - **Replace `{id}`** with the ID of the job listing you want to delete.
 
 - **Description**: This will delete the job listing with the specified ID.
 
-##Update job listing by ID
+## Update job listing by ID
 
 - **URL**: `PUT` http://localhost:8081/joblistings/{id}
 -**Replace `{id}`** with the ID of the job listing you want to update.
