@@ -5,7 +5,6 @@
   {
     "name": "Employer Name",
     "email": "employer@example.com"
-  }
-```
+  } ```
 
-- **Description** : This will create an employer with the provided name and email.
+- **Description:** This will create an employer with the provided name and email.
