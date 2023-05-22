@@ -67,10 +67,18 @@ To ensure the security of the Job Board Platform API, the following measures hav
 - Download all the programs you need: **the visual code** , **MySQL Server** , **MySQL WorkBench** and **Postman** .
 - Clone the project in Visual Studio Code.
 - write the MySQL server port 8081 in the `test.js` file.
-- Add the database name that you use in MySQL Workbench and your password in the `.evn` file.
 
 ```js
- DATABASE_URL="mysql://root:Aseel12345@localhost:3306/job_board"
+// Listen to port
+app.listen(8081, () =>
+  console.log("🚀 Server ready at: http://localhost:8081")
+);
+```
+
+- Add the database name that you use in MySQL Workbench and your password in the `.env` file.
+
+```js
+ DATABASE_URL="mysql://root:{Your database Password}@localhost:3306/{your database name}"
 ```
 
 - Now the project needs some downloads, open the terminal and download the following:
