@@ -8,4 +8,7 @@
 
 * [Testing for joblistings API](https://github.com/mirajamous/Job-Board-Platform-API/wiki/Testing-for-joblistings-API)
 
+* [Testing for seekers API](https://github.com/mirajamous/Job-Board-Platform-API/wiki/Test-for-seekers-API)
+
+
 
