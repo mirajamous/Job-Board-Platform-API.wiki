@@ -12,7 +12,7 @@
 
 * [Testing for Application-submission-API](https://github.com/mirajamous/Job-Board-Platform-API/wiki/Application-submission-API)
 
-*[Testing for user API](https://github.com/mirajamous/Job-Board-Platform-API/wiki/Testing-for-user)
+* [Testing for user API](https://github.com/mirajamous/Job-Board-Platform-API/wiki/Testing-for-user)
 
 
 
