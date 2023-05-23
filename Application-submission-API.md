@@ -6,7 +6,7 @@ To retrieve the list of all Applications, send a GET request to the following UR
 
 - **Description:** : This will return a list of all Application registered in the system.
 
--Example of response :
+- Example of response :
 ```json
 [
     {
